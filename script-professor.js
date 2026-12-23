@@ -10,7 +10,7 @@ formProf.addEventListener('submit', function (evento){
 
     if(nomeProf.value.trim() == ""){
         formularioValido = false;
-        nomeProf.classList.add("is-invalid"); 
+        nomeProf.classList.add("is-invalid");
         nomeProf.classList.remove("is-valid");
     } else{
         nomeProf.classList.add("is-valid");
@@ -25,13 +25,13 @@ formProf.addEventListener('submit', function (evento){
         registro.classList.add("is-valid");
         registro.classList.remove("is-invalid");
     }
-    if(registro.value.trim() ==""){
+    if(funcaoAula.value.trim() ==""){
         formularioValido = false;
         funcaoAula.classList.add("is-invalid");
-        funcaoAula.classList.add("is-valid");
+        funcaoAula.classList.remove("is-valid");
     } else{
         funcaoAula.classList.add("is-valid");
-        funcaoAula.classList.add("is-invalid");
+        funcaoAula.classList.remove("is-invalid");
     }
-  
+
 });
